@@ -74,3 +74,14 @@ Work through these in order, the way the engagement would actually run.
    ```
    Resulting as below.   
    <img width="588" height="58" alt="image" src="https://github.com/user-attachments/assets/30eaad01-d86b-4096-b3be-ed00aaa63ce4" />
+
+# Data Analysis
+1. Create KPI cards: total revenue, total target, and attainment percent.
+```sql
+SELECT
+  SUM(revenue) AS Total_revenue,
+  SUM(target) AS Total_target,
+  ROUND((SUM(revenue)/SUM(target))*100,2) AS Percentage
+FROM `SQL1.sales`;
+```
+<img width="438" height="57" alt="{5BC4B7F5-085E-4376-A551-09D1D63C43CB}" src="https://github.com/user-attachments/assets/57107ae3-15d4-489f-8052-93ec999fcecc" />
