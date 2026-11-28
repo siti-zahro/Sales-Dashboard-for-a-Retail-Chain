@@ -28,7 +28,7 @@ Work through these in order, the way the engagement would actually run.
 5. Add region and category filters that drive every chart on the page.
 6. Assemble a single dashboard with a clear title, one message per chart, and mobile-friendly sizing.
 7. Publish to Tableau Public and write a 5-sentence executive summary of what you see.
-
+---
 # Data Exploration
 
 1. Checking the type of each columns.
