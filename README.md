@@ -10,7 +10,7 @@ You have twelve months of sales by region, province, and category, with targets.
 I am the BI analyst on the commercial team.   
 **Deliverable**: a published, interactive one-page dashboard plus a 5-sentence executive summary.   
 
-The task:   
+### The Task
 Create one interactive page that answers, at a glance, how are we doing versus target, where, and in what categories, with the December season clearly visible.   
    
 <img width="721" height="881" alt="{A0E7274C-BAB3-4365-89F8-A64343B2ECFF}" src="https://github.com/user-attachments/assets/356654d2-226f-4f44-9ca4-79681c8d3edc" />
