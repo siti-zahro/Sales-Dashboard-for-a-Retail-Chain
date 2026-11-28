@@ -6,12 +6,14 @@ The VP of Sales gets a 40-tab spreadsheet every month and reads none of it.
 You have twelve months of sales by region, province, and category, with targets.   
 
 ---
-The task: one interactive page that answers, at a glance, how are we doing versus target, where, and in what categories, with the December season clearly visible.   
-<img width="721" height="881" alt="{A0E7274C-BAB3-4365-89F8-A64343B2ECFF}" src="https://github.com/user-attachments/assets/356654d2-226f-4f44-9ca4-79681c8d3edc" />
-
 ### My Role
 I am the BI analyst on the commercial team.   
-**Deliverable**: a published, interactive one-page dashboard plus a 5-sentence executive summary.
+**Deliverable**: a published, interactive one-page dashboard plus a 5-sentence executive summary.   
+
+The task:   
+Create one interactive page that answers, at a glance, how are we doing versus target, where, and in what categories, with the December season clearly visible.   
+   
+<img width="721" height="881" alt="{A0E7274C-BAB3-4365-89F8-A64343B2ECFF}" src="https://github.com/user-attachments/assets/356654d2-226f-4f44-9ca4-79681c8d3edc" />
 
 ## Data Source
 Data of monthly sales by region, province, and category from July 2025 to June 2026 are provided and can be downloaded at [Retail Sales File](https://www.millennialbusinessacademy.net/practice-projects/retail-sales-ph.csv), with the name of the file is `retail-sales-ph.csv`, containing 960 rows.   
