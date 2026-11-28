@@ -6,7 +6,7 @@ The VP of Sales gets a 40-tab spreadsheet every month and reads none of it.
 You have twelve months of sales by region, province, and category, with targets.   
 
 ---
-The ask: one interactive page that answers, at a glance, how are we doing versus target, where, and in what categories, with the December season clearly visible.
+The task: one interactive page that answers, at a glance, how are we doing versus target, where, and in what categories, with the December season clearly visible.
 
 ### My Role
 I am the BI analyst on the commercial team.   
@@ -18,7 +18,7 @@ The columns included are `month`, `region`, `province`, `category`, `units_sold`
 
 Source links: [Millennial Business Academy](https://www.millennialbusinessacademy.net/free-resources/practice-projects/tableau-regional-sales-dashboard#tasks)
 
-## Business Tasks
+## Business Task
 Work through these in order, the way the engagement would actually run.
 
 1. Create KPI cards: total revenue, total target, and attainment percent.
