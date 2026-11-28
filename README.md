@@ -43,8 +43,34 @@ Work through these in order, the way the engagement would actually run.
    FROM SQL1.sales
    LIMIT 1;
    ```
-   Resulting as below.
+   Resulting as below.   
    <img width="604" height="55" alt="{2CABA611-45F9-4F0C-B5E5-C8D507980A85}" src="https://github.com/user-attachments/assets/d39132e6-b355-47d2-bea4-8497c894eb09" />
 
 2. Checking the number of null value in each columns.
-   
+   ```sql
+   SELECT
+     COUNT(*)-COUNT(month) AS month,
+     COUNT(*)-COUNT(region) AS region,
+     COUNT(*)-COUNT(province) AS province,
+     COUNT(*)-COUNT(category) AS category,
+     COUNT(*)-COUNT(units_sold) AS units_sold,
+     COUNT(*)-COUNT(revenue) AS revenue,
+     COUNT(*)-COUNT(target) AS target
+   FROM `SQL1.sales`;
+   ```
+   Resulting 0 for all columns, means there is not a null cell in this data.
+
+3. Checking for duplicate rows in each columns.
+   ```sql
+   SELECT
+     COUNT(month)-COUNT(DISTINCT month) AS month,
+     COUNT(region)-COUNT(DISTINCT region) AS region,
+     COUNT(province)-COUNT(DISTINCT province) AS province,
+     COUNT(category)-COUNT(DISTINCT category) AS category,
+     COUNT(units_sold)-COUNT(DISTINCT units_sold) AS units_sold,
+     COUNT(revenue)-COUNT(DISTINCT revenue) AS revenue,
+     COUNT(target)-COUNT(DISTINCT target) AS target
+   FROM `SQL1.sales`;
+   ```
+   Resulting as below.
+   <img width="588" height="58" alt="image" src="https://github.com/user-attachments/assets/30eaad01-d86b-4096-b3be-ed00aaa63ce4" />
