@@ -6,17 +6,17 @@ The VP of Sales gets a 40-tab spreadsheet every month and reads none of it.
 You have twelve months of sales by region, province, and category, with targets.   
 The ask: one interactive page that answers, at a glance, how are we doing versus target, where, and in what categories, with the December season clearly visible.
 
-## My Role
+### My Role
 I am the BI analyst on the commercial team.   
 **Deliverable**: a published, interactive one-page dashboard plus a 5-sentence executive summary.
 
-# Data Source
+## Data Source
 Data of monthly sales by region, province, and category from July 2025 to June 2026 provided, with the name of the file is `retail-sales-ph.csv`, containing 960 rows.   
 Columns included are `month`, `region`, `province`, `category`, `units_sold`, `revenue`, `target`.   
 
 Quick links: [Millennial Business Academy](https://www.millennialbusinessacademy.net/practice-projects/retail-sales-ph.csv)
 
-# Business Tasks
+## Business Tasks
 Work through these in order, the way the engagement would actually run.
 
 1. Create KPI cards: total revenue, total target, and attainment percent.
