@@ -72,5 +72,5 @@ Work through these in order, the way the engagement would actually run.
      COUNT(target)-COUNT(DISTINCT target) AS target
    FROM `SQL1.sales`;
    ```
-   Resulting as below.
+   Resulting as below.   
    <img width="588" height="58" alt="image" src="https://github.com/user-attachments/assets/30eaad01-d86b-4096-b3be-ed00aaa63ce4" />
