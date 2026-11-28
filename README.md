@@ -34,14 +34,17 @@ Work through these in order, the way the engagement would actually run.
 1. Checking the type of each columns.
    ```sql
    SELECT TYPEOF(month) AS month,
-   TYPEOF(region) AS region,
-   TYPEOF(province) AS province,
-   TYPEOF(category) AS category,
-   TYPEOF(units_sold) AS units_sold,
-   TYPEOF(revenue) AS revenue,
-   TYPEOF(target) AS target
+      TYPEOF(region) AS region,
+      TYPEOF(province) AS province,
+      TYPEOF(category) AS category,
+      TYPEOF(units_sold) AS units_sold,
+      TYPEOF(revenue) AS revenue,
+      TYPEOF(target) AS target
    FROM SQL1.sales
    LIMIT 1;
    ```
-<img width="604" height="55" alt="{2CABA611-45F9-4F0C-B5E5-C8D507980A85}" src="https://github.com/user-attachments/assets/d39132e6-b355-47d2-bea4-8497c894eb09" />
+   Resulting as below.
+   <img width="604" height="55" alt="{2CABA611-45F9-4F0C-B5E5-C8D507980A85}" src="https://github.com/user-attachments/assets/d39132e6-b355-47d2-bea4-8497c894eb09" />
 
+2. Checking the number of null value in each columns.
+   
