@@ -16,7 +16,7 @@ I am the BI analyst on the commercial team.
 Data of monthly sales by region, province, and category from July 2025 to June 2026 are provided and can be downloaded at [Retail Sales File](https://www.millennialbusinessacademy.net/practice-projects/retail-sales-ph.csv), with the name of the file is `retail-sales-ph.csv`, containing 960 rows.   
 The columns included are `month`, `region`, `province`, `category`, `units_sold`, `revenue`, `target`.   
 
-Source links: [Millennial Business Academy - Tableau Project - Intermediate](https://www.millennialbusinessacademy.net/free-resources/practice-projects/tableau-regional-sales-dashboard#tasks)
+Source links: [Millennial Business Academy · Tableau Project·Intermediate](https://www.millennialbusinessacademy.net/free-resources/practice-projects/tableau-regional-sales-dashboard#tasks)
 
 ## Business Task
 Work through these in order, the way the engagement would actually run.
