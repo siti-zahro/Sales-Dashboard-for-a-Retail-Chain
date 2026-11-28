@@ -1,4 +1,4 @@
-# Sales-Dashboard-for-a-Retail-Chain
+# Sales Dashboard for a Retail Chain
 Tableau project : One page, four regions, twelve months: the interactive dashboard a VP actually reads.
 
 ## The brief
