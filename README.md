@@ -1,4 +1,4 @@
-# Sales Dashboard for a Retail Chain
+# 📊Sales Dashboard for a Retail Chain
 
 ## The Brief
 A personal-care retail chain operates across NCR, Luzon, Visayas, and Mindanao.   
