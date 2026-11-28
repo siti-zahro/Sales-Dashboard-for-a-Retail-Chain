@@ -1,5 +1,4 @@
-# Sales Dashboard for a Retail Chain
-Tableau project : One page, four regions, twelve months: the interactive dashboard a VP actually reads.
+# mmmSales Dashboard for a Retail Chain
 
 ## The brief
 A personal-care retail chain operates across NCR, Luzon, Visayas, and Mindanao.   
@@ -10,3 +9,20 @@ The ask: one interactive page that answers, at a glance, how are we doing versus
 ## My role
 I am the BI analyst on the commercial team.   
 **Deliverable**: a published, interactive one-page dashboard plus a 5-sentence executive summary.
+
+# Data Source
+Data of monthly sales by region, province, and category from July 2025 to June 2026 provided, with the name of the file is `retail-sales-ph.csv`, containing 960 rows.   
+Columns included are `month`, `region`, `province`, `category`, `units_sold`, `revenue`, `target`.   
+
+Quick links: [Millennial Business Academy](https://www.millennialbusinessacademy.net/practice-projects/retail-sales-ph.csv)
+
+# Business Tasks
+Work through these in order, the way the engagement would actually run.
+
+1. Create KPI cards: total revenue, total target, and attainment percent.
+2. Build a monthly revenue trend line with the target as a reference line; the holiday spike should be obvious.
+3. Build a revenue-by-region bar chart sorted descending, with attainment percent as a label or color.
+4. Build a category treemap or bar to show the mix, and identify the leading category.
+5. Add region and category filters that drive every chart on the page.
+6. Assemble a single dashboard with a clear title, one message per chart, and mobile-friendly sizing.
+7. Publish to Tableau Public and write a 5-sentence executive summary of what you see.
