@@ -63,7 +63,7 @@ Work through these in order, the way the engagement would actually run.
    ```
    Resulting 0 for all columns, means there is not a null cell in this data.
 
-3. Checking for duplicate rows in each columns.
+3. Checking for duplicate rows.
    ```sql
    SELECT
      COUNT(month)-COUNT(DISTINCT month) AS month,
@@ -78,25 +78,23 @@ Work through these in order, the way the engagement would actually run.
    Resulting as below.   
    <img width="588" height="58" alt="image" src="https://github.com/user-attachments/assets/30eaad01-d86b-4096-b3be-ed00aaa63ce4" />
 
-## Data Analysis
-Checking the KPI cards: total revenue, total target, and attainment percent.
-```sql
-SELECT
-  SUM(revenue) AS Total_revenue,
-  SUM(target) AS Total_target,
-  ROUND((SUM(revenue)/SUM(target))*100,2) AS Percentage
-FROM `SQL1.sales`;
-```
-<img width="438" height="57" alt="{5BC4B7F5-085E-4376-A551-09D1D63C43CB}" src="https://github.com/user-attachments/assets/57107ae3-15d4-489f-8052-93ec999fcecc" />
-
 ---
 # Business Task and Output
 Work through these in order, the way the engagement would actually run.
 
 1. Create KPI cards: total revenue, total target, and attainment percent.
-2. Build a monthly revenue trend line with the target as a reference line; the holiday spike should be obvious.
-3. Build a revenue-by-region bar chart sorted descending, with attainment percent as a label or color.
-4. Build a category treemap or bar to show the mix, and identify the leading category.
-5. Add region and category filters that drive every chart on the page.
-6. Assemble a single dashboard with a clear title, one message per chart, and mobile-friendly sizing.
-7. Publish to Tableau Public and write a 5-sentence executive summary of what you see.
+   ```sql
+   SELECT
+     SUM(revenue) AS Total_revenue,
+     SUM(target) AS Total_target,
+     ROUND((SUM(revenue)/SUM(target))*100,2) AS Percentage
+   FROM `SQL1.sales`;
+   ```
+   <img width="438" height="57" alt="{5BC4B7F5-085E-4376-A551-09D1D63C43CB}" src="https://github.com/user-attachments/assets/57107ae3-15d4-489f-8052-93ec999fcecc" />
+
+3. Build a monthly revenue trend line with the target as a reference line; the holiday spike should be obvious.
+4. Build a revenue-by-region bar chart sorted descending, with attainment percent as a label or color.
+5. Build a category treemap or bar to show the mix, and identify the leading category.
+6. Add region and category filters that drive every chart on the page.
+7. Assemble a single dashboard with a clear title, one message per chart, and mobile-friendly sizing.
+8. Publish to Tableau Public and write a 5-sentence executive summary of what you see.
