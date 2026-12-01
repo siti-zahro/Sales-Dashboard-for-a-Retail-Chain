@@ -32,7 +32,7 @@ Work through these in order, the way the engagement would actually run.
 6. Assemble a single dashboard with a clear title, one message per chart, and mobile-friendly sizing.
 7. Publish to Tableau Public and write a 5-sentence executive summary of what you see.
 ---
-# Data Validation
+# Data Checking
 
 1. Checking the type of each columns.
    ```sql
