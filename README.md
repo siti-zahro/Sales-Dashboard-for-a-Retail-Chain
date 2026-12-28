@@ -21,7 +21,7 @@ The columns included are `month`, `region`, `province`, `category`, `units_sold`
 
 Source links: [Millennial Business Academy · Tableau Project · Intermediate](https://www.millennialbusinessacademy.net/free-resources/practice-projects/tableau-regional-sales-dashboard#tasks)
 <br><br>
-Data visualization: [Tableau](https://public.tableau.com/views/RetailSalesMBADashboard/Dashboard1?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+Data visualization: [Tableau](https://public.tableau.com/views/RetailSalesMBADashboard/Dashboard1?:language=en-GB&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link) [STILL ON PROGRESS]
 
 ## Business Task
 Work through these in order, the way the engagement would actually run.
